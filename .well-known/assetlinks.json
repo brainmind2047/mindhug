@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "space.mindhug.app",
+        "sha256_cert_fingerprints": ["96:FE:6C:14:23:19:4D:F2:19:6F:DB:4E:67:23:D0:98:BA:87:52:35:9A:EB:CA:14:81:1C:AF:C1:7B:BB:A6:6F"]
+      }
+    }]
